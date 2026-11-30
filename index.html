@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgentFlow — Multi-Agent Task Orchestrator</title>
+<meta name="description" content="AgentFlow breaks a complex task into subtasks, runs three specialist AI agents in parallel — Researcher, Coder, Reviewer — and merges their work into one report.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo">◆</span> AgentFlow</div>
+  <p class="tagline">Multi-Agent Task Orchestrator — one goal, three agents, one report.</p>
+  <button id="themeBtn" class="btn ghost" type="button">🌙 Dark / Light</button>
+</header>
+
+<main class="layout">
+  <!-- Input -->
+  <section class="card input-card">
+    <h2>1 · Describe the mission</h2>
+    <label for="taskInput">Complex task</label>
+    <textarea id="taskInput" rows="3" placeholder="e.g. Research the Indonesian electric-vehicle market and build a landing page for it"></textarea>
+
+    <div class="presets">
+      <span class="label">Try a preset:</span>
+      <button class="chip" data-preset="research" type="button">📊 Market research</button>
+      <button class="chip" data-preset="landing" type="button">🌐 Build a landing page</button>
+      <button class="chip" data-preset="review" type="button">🔍 Code review</button>
+    </div>
+
+    <div class="row">
+      <label class="inline"><input type="checkbox" id="deepMode"> Deep mode (more subtasks per agent)</label>
+      <button id="runBtn" class="btn primary" type="button">▶ Run Agents</button>
+      <button id="resetBtn" class="btn ghost" type="button">Reset</button>
+    </div>
+    <p id="statusLine" class="status">Idle — pick a preset or type a task, then Run Agents.</p>
+  </section>
+
+  <!-- Plan -->
+  <section class="card plan-card">
+    <h2>2 · Decomposition plan</h2>
+    <p class="muted">The orchestrator splits your task into subtasks and assigns each one to the best agent.</p>
+    <ol id="planList" class="plan"><li class="empty">No plan yet.</li></ol>
+  </section>
+
+  <!-- Agents -->
+  <section class="card agents-card">
+    <h2>3 · Agents working in parallel</h2>
+    <div class="agents">
+      <article class="agent" id="agent-researcher">
+        <div class="agent-head"><span class="avatar">🔎</span><div><h3>Researcher</h3><p class="muted">Gathers facts &amp; sources</p></div><span class="badge" data-state>idle</span></div>
+        <div class="progress"><div class="bar" data-bar></div></div>
+        <ul class="log" data-log><li class="empty">Waiting for a task…</li></ul>
+      </article>
+      <article class="agent" id="agent-coder">
+        <div class="agent-head"><span class="avatar">💻</span><div><h3>Coder</h3><p class="muted">Builds &amp; implements</p></div><span class="badge" data-state>idle</span></div>
+        <div class="progress"><div class="bar" data-bar></div></div>
+        <ul class="log" data-log><li class="empty">Waiting for a task…</li></ul>
+      </article>
+      <article class="agent" id="agent-reviewer">
+        <div class="agent-head"><span class="avatar">🧐</span><div><h3>Reviewer</h3><p class="muted">Checks quality &amp; risks</p></div><span class="badge" data-state>idle</span></div>
+        <div class="progress"><div class="bar" data-bar></div></div>
+        <ul class="log" data-log><li class="empty">Waiting for a task…</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Report -->
+  <section class="card report-card">
+    <h2>4 · Merged report</h2>
+    <div class="row">
+      <button id="exportBtn" class="btn primary" type="button" disabled>⬇ Export report (.txt)</button>
+      <button id="copyBtn" class="btn ghost" type="button" disabled>📋 Copy report</button>
+    </div>
+    <pre id="report" class="report">Run the agents to generate the merged report here.</pre>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>AgentFlow — Zyrelyx Global AI Hackathon 2026 · Solo build · No backend, no API key: the three agents are a deterministic in-browser orchestration engine, so the demo runs fully offline.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
