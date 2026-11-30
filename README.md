@@ -8,6 +8,23 @@
 Built solo for the **Zyrelyx Global AI Hackathon 2026** (Devpost, AI agents /
 multi-agent theme, deadline 7 Dec 2026 12:00 WIB, $15,000 single winner).
 
+Version 1.1.0 — sprint build, 1 Dec 2026.
+
+## Sprint development 1–7 Dec 2026
+
+Per the Zyrelyx rules, core code must be developed during the 1–7 Dec 2026
+sprint. AgentFlow v1.0 was built on 30 Nov; the following features were
+developed during the sprint and shipped in v1.1.0 (1 Dec 2026):
+
+- **Save / Load Plan** — save the current decomposition plan (task, Deep
+  mode, subtasks) to `localStorage` and reload it later, so a plan survives
+  a page refresh.
+- **Export report as JSON** — the merged report can now be downloaded as
+  structured `agentflow-report.json` (mission, plan, per-agent sections,
+  verdict) in addition to `.txt`.
+- **New preset: Launch a startup MVP** — a 7-subtask pipeline (validate
+  idea → define MVP scope → build → launch plan) covering all three agents.
+
 ## Live demo
 
 - App: `https://fahmihackthon-dev.github.io/agentflow/` *(after Pages is enabled — see PUSH.md)*
@@ -33,11 +50,12 @@ User task ──▶ Orchestrator (decompose) ──▶ Researcher ─┐
 
 ## Features
 
-- 3 presets: 📊 Market research · 🌐 Build a landing page · 🔍 Code review
+- 4 presets: 📊 Market research · 🌐 Build a landing page · 🔍 Code review · 🚀 Launch a startup MVP
+- Save / Load plan via localStorage
 - Free-form tasks: any complex task gets a generic 6-subtask plan
 - Deep mode: +3 extra subtasks (cross-check, polish, final quality gate)
 - Live per-agent activity logs with timestamps and progress bars
-- Merged report panel with **Export .txt** and **Copy to clipboard**
+- Merged report panel with **Export .txt**, **Export .json** and **Copy to clipboard**
 - Dark / light theme, responsive layout, fully offline
 
 ## Tech stack

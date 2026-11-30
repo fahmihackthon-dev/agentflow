@@ -26,12 +26,15 @@
       <button class="chip" data-preset="research" type="button">📊 Market research</button>
       <button class="chip" data-preset="landing" type="button">🌐 Build a landing page</button>
       <button class="chip" data-preset="review" type="button">🔍 Code review</button>
+      <button class="chip" data-preset="startup" type="button">🚀 Launch a startup MVP</button>
     </div>
 
     <div class="row">
       <label class="inline"><input type="checkbox" id="deepMode"> Deep mode (more subtasks per agent)</label>
       <button id="runBtn" class="btn primary" type="button">▶ Run Agents</button>
       <button id="resetBtn" class="btn ghost" type="button">Reset</button>
+      <button id="savePlanBtn" class="btn ghost" type="button" disabled>💾 Save Plan</button>
+      <button id="loadPlanBtn" class="btn ghost" type="button" disabled>📂 Load Plan</button>
     </div>
     <p id="statusLine" class="status">Idle — pick a preset or type a task, then Run Agents.</p>
   </section>
@@ -71,13 +74,14 @@
     <div class="row">
       <button id="exportBtn" class="btn primary" type="button" disabled>⬇ Export report (.txt)</button>
       <button id="copyBtn" class="btn ghost" type="button" disabled>📋 Copy report</button>
+      <button id="exportJsonBtn" class="btn ghost" type="button" disabled>⬇ Export report (.json)</button>
     </div>
     <pre id="report" class="report">Run the agents to generate the merged report here.</pre>
   </section>
 </main>
 
 <footer class="foot">
-  <p>AgentFlow — Zyrelyx Global AI Hackathon 2026 · Solo build · No backend, no API key: the three agents are a deterministic in-browser orchestration engine, so the demo runs fully offline.</p>
+  <p>AgentFlow — Zyrelyx Global AI Hackathon 2026 · Solo build · v1.1.0 — sprint build, 1 Dec 2026 · No backend, no API key: the three agents are a deterministic in-browser orchestration engine, so the demo runs fully offline.</p>
 </footer>
 <script src="app.js"></script>
 </body>
