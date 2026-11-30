@@ -32,7 +32,6 @@ Verify with `get_file_contents` that all 6 files exist on GitHub.
 
 ## 4. Submit to Zyrelyx (Devpost)
 
-- Hackathon: https://zyrelyx.devpost.com/ (verify the exact URL on Devpost first)
-- Deadline: 7 Dec 2026 00:00 ET — check the Rules tab for solo eligibility
-  (not yet explicitly verified) before submitting.
+- Hackathon: https://zyrelyx-global-ai-hackathon.devpost.com/
+- Deadline: 7 Dec 2026 12:00 WIB — solo verified: individually or in teams of up to 4. Submissions open 1 Dec 12:00 WIB, judging 8-12 Dec, winners 13 Dec.
 - Submission needs: public repo link, live demo URL, description, demo video.

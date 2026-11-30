@@ -6,7 +6,7 @@
 > export.
 
 Built solo for the **Zyrelyx Global AI Hackathon 2026** (Devpost, AI agents /
-multi-agent theme, deadline 7 Dec 2026 00:00 ET, $15,000 single winner).
+multi-agent theme, deadline 7 Dec 2026 12:00 WIB, $15,000 single winner).
 
 ## Live demo
 
